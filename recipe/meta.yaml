@@ -1,5 +1,5 @@
 {% set name = "gpx" %}
-{% set version = "2026.1.0" %}
+{% set version = "2026.4.0" %}
 {% set python_min = "3.11" %}
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/gpx-{{ version }}.tar.gz
-  sha256: 85997fe2c9759b3c8038f4c48a8b786f50baf7cee851f7a9d212843a43e2741d
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/gpx-{{ version }}.tar.gz
+  sha256: ff64a5d64bebf7e32c9d38b7a135cdc40cbaa64d92f537a053b050fcea2d2f4d
 
 build:
   noarch: python
